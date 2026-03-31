@@ -1,0 +1,44 @@
+# nginx-waf-feeds configuration
+# Copy to /etc/nginx-waf-feeds/config.yaml and adjust
+
+general:
+  # Directory where IP list files are written
+  lists_dir: /etc/nginx/waf-lists
+  # Command to reload nginx after updates (empty to disable)
+  reload_command: "systemctl reload nginx"
+  # Log level: debug, info, warn, error
+  log_level: info
+  # Log format: text or json
+  log_format: text
+
+# Health/metrics server (optional)
+server:
+  listen: ":9101"
+  enabled: false
+
+feeds:
+  - name: cloudflare-ipv4
+    url: https://www.cloudflare.com/ips-v4
+    output: cloudflare.txt
+    schedule: "0 */6 * * *"  # Every 6 hours
+    tags: [cdn, cloudflare]
+
+  - name: cloudflare-ipv6
+    url: https://www.cloudflare.com/ips-v6
+    output: cloudflare.txt
+    append: true
+    schedule: "0 */6 * * *"
+    tags: [cdn, cloudflare]
+
+  - name: tor-exits
+    url: https://check.torproject.org/torbulkexitlist
+    output: tor-exits.txt
+    schedule: "*/30 * * * *"  # Every 30 minutes
+    tags: [tor, anonymous]
+
+  - name: spamhaus-drop
+    url: https://www.spamhaus.org/drop/drop.txt
+    output: spamhaus.txt
+    schedule: "0 0 * * *"  # Daily
+    parser: spamhaus
+    tags: [threats, spam]
