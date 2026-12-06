@@ -35,3 +35,6 @@ Thumbs.db
 # Test artifacts
 coverage.out
 coverage.html
+
+# Local GitHub wiki source. Published with wiki/scripts/update-wiki.sh.
+wiki/

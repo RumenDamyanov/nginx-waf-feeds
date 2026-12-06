@@ -1,28 +1,9 @@
-# Supporting nginx-waf-feeds
+# Funding
 
-If you find this project useful, consider supporting its development.
+Support this project on [Liberapay](https://liberapay.com/RumenX).
 
-## Sponsorship Options
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/RumenX/donate)
 
-| Platform | Link |
-|----------|------|
-| GitHub Sponsors | [github.com/sponsors/RumenDamyanov](https://github.com/sponsors/RumenDamyanov) |
-| Ko-fi | [ko-fi.com/rumenx](https://ko-fi.com/rumenx) |
-| Buy Me a Coffee | [buymeacoffee.com/rumenx](https://buymeacoffee.com/rumenx) |
+The button opens the donation form and does not prefill an amount. Liberapay accepts three optional query parameters on that URL: `amount`, `currency` (such as `EUR` or `USD`), and `period` (`weekly`, `monthly`, or `yearly`). For example, `https://liberapay.com/RumenX/donate?amount=5&currency=EUR&period=monthly` suggests €5 per month. The donor can still change every value.
 
-## Other Ways to Support
-
-- Star the repository
-- Share with others who might find it useful
-- Report bugs and issues
-- Improve documentation
-- Contribute code
-
-## How Funds Are Used
-
-Sponsorship funds support:
-
-- Development time
-- Testing infrastructure
-- Documentation efforts
-- Community support
+Liberapay is the only payment method for this project. Support is not only money. To help in another way, contact the author at [contact@rumenx.com](mailto:contact@rumenx.com).
